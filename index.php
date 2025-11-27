@@ -21,7 +21,7 @@ $userData = $data['userData'];
 $network = $data['network'];
 
 if ($newSession) {
-    $message = "Welcome to Quick SMS Portal. Please vote for your favourite service from Arkesel" .
+    $message = "Welcome to Quick SMS Portal. Please vote for your favourite service" .
         "\n1. SMS" .
         "\n2. Voice" .
         "\n3. Email" .
